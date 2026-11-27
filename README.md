@@ -1,20 +1,23 @@
-# Phytera AgriTech Website
+# Phytera AgriTech
 
-Official website for **Phytera AgriTech**.
+[Visit the website](https://phytera-agritech.github.io/phytera-website/)
+
+A responsive, forest-green Phytera website with modular pod concepts, an interactive garden planner, downloadable garden plans, a plant-care app demo, and community and farm vision sections.
+
+## Editing
+
+- `index.html`: page content and accessible controls
+- `styles.css`: responsive layout and styling
+- `script.js`: garden planner, downloads, app demo, and vision dialogs
+- `phytera-reference.png`: the supplied Phytera visual reference
+- `favicon.svg`: browser icon
 
 ## Local preview
 
-Open `index.html` in a browser, or serve the folder with any static web server.
+Run `python3 -m http.server 8000` in the repository root, then visit `http://localhost:8000`.
 
-## GitHub Pages
+## Hosting
 
-This site is designed to work as a static GitHub Pages website from the repository root.
+GitHub Pages publishes the `main` branch from the repository root. No build step or installation is needed.
 
-Repository: https://github.com/Phytera-AgriTech/phytera-website
-
-## Structure
-
-- `index.html` — main webpage
-- `styles.css` — responsive styling and visual system
-- `script.js` — navigation and interaction behavior
-- `assets/` — Phytera visual assets
+Products are concepts in development. App readings are illustrative, not connected sensor readings. Garden plans download locally. There is no checkout or collection of customer information. Google Fonts fall back to system fonts when unavailable.
